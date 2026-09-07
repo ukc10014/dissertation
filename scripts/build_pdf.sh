@@ -14,6 +14,12 @@ XREFS=build/xrefs.tex
 # \ref{ch:...} to an excluded chapter still prints its real number instead of ??.
 # Excluded chapters get a stub \newlabel plus an anchor so the link is not dangling.
 awk '
+  match($0, /\\setcounter\{chapter\}\{-?[0-9]+\}/) {
+    s = substr($0, RSTART, RLENGTH)
+    sub(/.*\{chapter\}\{/, "", s)
+    sub(/\}.*/, "", s)
+    n = s + 0
+  }
   /^# / {
     if ($0 ~ /\{-\}/ || $0 ~ /\{\.unnumbered\}/) next
     n++
