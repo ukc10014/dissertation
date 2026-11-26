@@ -74,3 +74,34 @@
 }{%
   \par\endgroup\medskip
 }
+
+% ---------------------------------------------------------------------------
+% Critiqued text with AI side notes (Appendix A; see filters/charter.lua)
+% Main text left in \small, objections right; columns resync at each anchor.
+% ---------------------------------------------------------------------------
+\usepackage{paracol}
+\footnotelayout{p}
+\newcommand{\critiquedstart}{%
+  \columnratio{0.47}%
+  \setlength{\columnsep}{6mm}%
+  \setlength{\columnseprule}{0.2pt}%
+  \colseprulecolor{charterframe!60}%
+  \begin{paracol}{2}%
+  \small
+}
+\newcommand{\critiquedstop}{\end{paracol}}
+
+% #1: tcolorbox keys (colours); #2: model label printed above the note
+\newtcolorbox{sidenote}[2][]{%
+  enhanced, sharp corners,
+  colback=charteryellow, colframe=charteryellowframe,
+  boxrule=0pt, leftrule=1.2pt,
+  left=2mm, right=1.5mm, top=1mm, bottom=1.2mm,
+  before skip=0pt, after skip=1.8mm,
+  fontupper=\sffamily\scriptsize,
+  before upper={%
+    \setstretch{1.05}\RaggedRight\setlength{\parindent}{0pt}%
+    {\tiny\color{black!55}#2}\par\vspace{0.3mm}%
+  },
+  #1
+}

@@ -1,0 +1,41 @@
+I'll read the thin values appendix in the thesis and then write the objections as short, headed notes.
+
+Here are 15 objections to Appendix A, each tagged with the passage it targets so your coding agent can place it. I've avoided repeating the four you already raise in A.4, except where I think your proposed reply fails.
+
+## The thick/thin distinction
+
+**O1. "Thin" bundles three different properties** *(A.1.1, A.3)*. "Thin" variously means few in number, general across substrates, and low in content. These come apart: "maximise paperclips" is short and applies to any agent, yet is not thin in your sense. Each advantage in A.3 trades on a different one of the three, so the case for thinness is never made for a single property.
+
+**O2. Thin is abstracted from thick, not prior to it** *(A.1.1)*. Your usage is closer to Walzer's moral minimalism than to Williams's thick concepts, and Walzer's point is that thin morality is a distillate of thick practice. If recognising suffering in an alien substrate needs something like care or attentiveness, the seed set depends on the dispositions it excludes.
+
+**O3. Thin in statement, thick in application** *(A.2, seed list)*. "Suffering", "gratuitous", "complex" and "more than required" underdetermine action. The interpretation comes either from the human corpus, which makes it thick after all, or from the ASI, which leaves it unconstrained. Either way the thinness does not survive application.
+
+## The individual values
+
+**O4. Impartiality is both judge and candidate** *(A.1.3, A.2)*. The impartial standpoint is used to select the value set, and impartiality is then a member of it. Goertzel's argument also faces a dilemma. If impartiality is convergent because it is simpler, seeding it is redundant. If it needs a "compassionate seed", it is contingent and thick in origin. And computational economy shows efficiency, not normativity.
+
+**O5. Non-production slides into minimisation** *(A.2, A.4)*. The text says "non-production" in A.2 and "suffering reduction" in A.4, and cites minimising views (Vinding, Pearce, Mogensen). As a constraint, it permits indifference to existing alien suffering, an acts/omissions line that is hard to defend from the point of view of the universe. As a goal, it is insatiable and licenses rescue missions or Metzinger-style anti-natalism, against satiability and stewardship.
+
+**O6. The suffering value presupposes a theory of mind you leave open** *(A.2)*. Applying it to digital or alien minds needs an account of consciousness and valence, which the appendix treats as unsettled. The asymmetry is also a contested, substantive axiology, so including it is a first-order bet, not a minimal commitment.
+
+**O7. Satiability is neither straightforward nor stable** *(A.2, A.3)*. In Bostrom it follows from deference if we are late, so it lapses if we are early. It conflicts with "open-ended scientific understanding at cosmic scales", since knowledge is the paradigm unbounded drive. Satiable agents are outcompeted by insatiable ones (Hanson). Listing it as an advantage in A.3 is circular, because thin values "include" it only by stipulation.
+
+**O8. Information stewardship has no measure and an inverted Moore** *(A.2)*. Shannon and Kolmogorov measures peak at noise, so any measure of "valuable complexity" smuggles in a value. The Moore sentence runs against the isolation test, which says value needs no observer, and it conflates bearing intrinsic value with being a moral patient. You concede that the Wheeler/Smart/Dick coupling reintroduces an occupied evaluator, which removes the contrast with Bostrom.
+
+**O9. Stewardship is status-quo partiality** *(A.2)*. "Do not destroy what exists" privileges the actual over the possible. That is a temporal partiality, which A.1.3 excludes. Since all computation erases information (Landauer), "gratuitously" does the work unexplained.
+
+## Structure and coherence
+
+**O10. No priority ordering** *(A.2)*. You note that Claude's constitution has a laddered priority, but your set has none. A suffering-filled biosphere is complex information: preserve it or not? Cooperate with a host whose norms permit suffering? Without an ordering, judgment decides every hard case, which returns to O3.
+
+**O11. Constraints give a floor, not a good future** *(A.2, "side constraints")*. The seed values are mostly prohibitions, and the ends are left to the ASI. An inert, satiable, non-suffering archive-keeper satisfies all of them. The proposal therefore shows at most "not catastrophic", while the thesis claims such a future need not be less valuable.
+
+**O12. Omission is not neutral, and minimal is not humble** *(A.3)*. Parsimony cuts the other way on the fragility-of-value view, where leaving out dimensions is how optimisation goes wrong. Thin seeding is a bet against totalist axiologies (astronomical waste). Under moral uncertainty the humble option is plausibly deferral or corrigibility, not a small fixed seed plus autonomy.
+
+**O13. The lock-in dilemma** *(A.2 autonomy bullet, fn. 9, A.3)*. If the seeds are revisable, thinness buys nothing lasting and everything rests on the reflection procedure, which fn. 9 admits is unsolved. If they are not, this is lock-in of a smaller but highly consequential set. "Reduced lock-in" counts items rather than stakes.
+
+**O14. The proposal violates its own stewardship value** *(A.2, Appendix B)*. Human thick values are existing complex information. Declining to transmit them fails stewardship, unless archiving counts as preserving, which is the unargued move behind "archive, not mandate". Seeding thick values and letting the ASI prune them keeps more option value than seeding thin ones and hoping they grow. Relatedly, a thin-valued ASI must preserve humans, which sits oddly with the extinction-as-transition framing.
+
+**O15. The supports and the evidence pull against the conclusion** *(A intro, A.2, A.4)*. The contemplative tradition doubts that being beats non-being, while the informational one values the persistence of complexity. They cannot jointly support one set. "Compatible with whatever norms exist" depends on content, not on how many values there are, and thinness "wins" whether we are early or late, which suggests the argument is not sensitive to that uncertainty. Testing against "radically alien" minds through human-trained LLMs is a proxy test. That includes this critique, written by a model whose constitution A.2 cites as evidence.
+
+O11, O13 and O14 seem to me the most damaging, because they attack the proposal on its own terms and not from a rival ethics. I can also give you these as a Markdown or LaTeX file with one sidenote block per objection.

@@ -1,8 +1,10 @@
 --[[
 charter.lua: render the von Neumann probe constitutions as boxed artifacts.
 
-  ::: {.charter src="assets/bvnp_constitutions/<file>"}
+  ::: {.charter src="assets/bvnp_constitutions/<file>" bg="charterblue" frame="charterblueframe"}
   :::
+
+(bg and frame are optional xcolor names, defined in templates/preamble.tex)
 
 pulls the Markdown file at `src` (or uses the div's own content if no src)
 and wraps it in the LaTeX `charter` environment defined in
@@ -59,7 +61,79 @@ local function wrap_env(env, blocks)
   return out
 end
 
+--[[
+Critiqued text with side notes (Appendix A):
+
+  ::: critiqued
+  ...main text...
+
+  ::: {.sidenotes src="assets/thinvalues_critiques/<file>" ids="O5,O6"
+       label="Claude Fable 5.2 (medium)" bg="charteryellow" frame="charteryellowframe"}
+  :::
+
+  ...more main text...
+  :::
+
+`critiqued` becomes a two-column paracol: main text left, notes right.
+Each `sidenotes` div syncs the columns at that point (\switchcolumn*), sets
+the requested objections in the right column, and returns to the left.
+Objections are looked up by id in `src`: a paragraph that opens with bold
+"O<n>." is objection O<n>; anything else in the file is ignored.
+]]
+
+local objection_cache = {}
+
+local function objections_from(path)
+  if objection_cache[path] then return objection_cache[path] end
+  local map = {}
+  for _, block in ipairs(read_source(path)) do
+    if block.t == 'Para' and block.content[1] and block.content[1].t == 'Strong' then
+      local id = pandoc.utils.stringify(block.content[1]):match('^(O%d+)%.')
+      if id then map[id] = block end
+    end
+  end
+  objection_cache[path] = map
+  return map
+end
+
+local function sidenotes(div)
+  local src = div.attributes.src
+  if not src then error('charter.lua: sidenotes div needs src') end
+  local map = objections_from(src)
+  local label = div.attributes.label or ''
+  local opts = {}
+  if div.attributes.bg then table.insert(opts, 'colback=' .. div.attributes.bg) end
+  if div.attributes.frame then table.insert(opts, 'colframe=' .. div.attributes.frame) end
+  local optstr = '[' .. table.concat(opts, ',') .. ']'
+
+  -- sync="no": continue the right column where it left off instead of
+  -- aligning with the anchor, so a dense run of notes does not hold up the text
+  local switch = div.attributes.sync == 'no' and '\\switchcolumn' or '\\switchcolumn*'
+  local out = pandoc.Blocks({ pandoc.RawBlock('latex', switch) })
+  for id in (div.attributes.ids or ''):gmatch('[^,%s]+') do
+    local para = map[id]
+    if not para then error('charter.lua: no objection ' .. id .. ' in ' .. src) end
+    out:insert(pandoc.RawBlock('latex', '\\begin{sidenote}' .. optstr .. '{' .. label .. '}'))
+    out:insert(para)
+    out:insert(pandoc.RawBlock('latex', '\\end{sidenote}'))
+  end
+  out:insert(pandoc.RawBlock('latex', '\\switchcolumn'))
+  return out
+end
+
 function Div(div)
+  if div.classes:includes('sidenotes') then
+    if is_latex() then return sidenotes(div) end
+    return {}
+  end
+
+  if div.classes:includes('critiqued') and is_latex() then
+    local out = pandoc.Blocks({ pandoc.RawBlock('latex', '\\critiquedstart') })
+    out:extend(div.content)
+    out:insert(pandoc.RawBlock('latex', '\\critiquedstop'))
+    return out
+  end
+
   if div.classes:includes('charter') then
     local blocks = div.content
     if div.attributes.src then
@@ -67,7 +141,15 @@ function Div(div)
     end
     blocks = restyle_headers(blocks)
     if is_latex() then
-      return wrap_env('charter', blocks)
+      local opts = {}
+      if div.attributes.bg then table.insert(opts, 'colback=' .. div.attributes.bg) end
+      if div.attributes.frame then table.insert(opts, 'colframe=' .. div.attributes.frame) end
+      local begin = '\\begin{charter}'
+      if #opts > 0 then begin = begin .. '[' .. table.concat(opts, ',') .. ']' end
+      local out = pandoc.Blocks({ pandoc.RawBlock('latex', begin) })
+      out:extend(blocks)
+      out:insert(pandoc.RawBlock('latex', '\\end{charter}'))
+      return out
     end
     div.content = blocks
     return div
