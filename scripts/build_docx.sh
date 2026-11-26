@@ -1,48 +1,54 @@
-#!/bin/bash
+#!/usr/bin/env bash
+#
+# Build a Word document, for reading in Word or uploading to Google Docs.
+#
+#   scripts/build_docx.sh              whole thesis (same chapters as the PDF)
+#   scripts/build_docx.sh ch_00_intro  a single chapter
+#
+set -euo pipefail
 
-# Build a single chapter to DOCX with bibliography
-# Usage: ./scripts/build_docx.sh ch_00_intro
-# Or:    ./scripts/build_docx.sh chapters/ch_00_intro.md
+cd "$(dirname "$0")/.."
+mkdir -p build
 
-set -e
+TITLE="On Succession: How Bad is Human Non-continuation in Large Worlds with Other Minds?"
+FILTER=scripts/latex_for_docx.lua
 
-if [ -z "$1" ]; then
-  echo "Usage: $0 <chapter_name>"
-  echo "Example: $0 ch_00_intro"
-  echo "     or: $0 chapters/ch_00_intro.md"
-  exit 1
-fi
-
-# Extract chapter name
-INPUT="$1"
-if [[ "$INPUT" == chapters/* ]]; then
-  # Strip "chapters/" prefix if provided
-  CHAPTER=$(basename "$INPUT" .md)
-  INPUT_FILE="$INPUT"
+if [ $# -gt 0 ]; then
+  CHAPTER=$(basename "$1" .md)
+  INPUT="chapters/${CHAPTER}.md"
+  if [ ! -f "$INPUT" ]; then
+    echo "Error: $INPUT not found" >&2
+    exit 1
+  fi
+  SOURCES=("$INPUT")
+  OUTPUT="build/${CHAPTER}.docx"
 else
-  # Assume just the chapter name was provided
-  CHAPTER="$1"
-  CHAPTER=$(basename "$CHAPTER" .md)
-  INPUT_FILE="chapters/${CHAPTER}.md"
+  source scripts/chapters.sh
+  # abstract.md, not templates/abstract.tex: the LaTeX version is only wired
+  # into the PDF via include-before-body, which the docx writer ignores.
+  # Drop its title heading (the docx already carries one) and leave the rest
+  # unnumbered, so the abstract does not consume a chapter number.
+  awk '!seen && /^# / { seen = 1; next }
+       /^#+ / && $0 !~ /\{-\}/ { print $0 " {-}"; next }
+       { print }' abstract.md > build/abstract_docx.md
+  SOURCES=(build/abstract_docx.md "${FILES[@]}")
+  OUTPUT=build/thesis.docx
 fi
 
-# Check if input file exists
-if [ ! -f "$INPUT_FILE" ]; then
-  echo "Error: File $INPUT_FILE not found"
-  exit 1
+REFDOC=()
+if [ -f templates/reference.docx ]; then
+  REFDOC=(--reference-doc=templates/reference.docx)
 fi
 
-OUTPUT_FILE="build/${CHAPTER}.docx"
+scripts/chapter_labels.sh > build/all_chapter_labels.tsv
 
-echo "Building $INPUT_FILE -> $OUTPUT_FILE"
+pandoc --defaults=defaults.yaml \
+  --lua-filter="$FILTER" \
+  --metadata title="$TITLE" \
+  --metadata chapter-labels=build/all_chapter_labels.tsv \
+  --toc \
+  ${REFDOC[@]+"${REFDOC[@]}"} \
+  "${SOURCES[@]}" \
+  -o "$OUTPUT"
 
-pandoc "$INPUT_FILE" \
-  -o "$OUTPUT_FILE" \
-  --bibliography=bib/bibliography_ukc.bib \
-  --bibliography=bib/ch03_additions.bib \
-  --citeproc \
-  --csl=https://www.zotero.org/styles/chicago-author-date \
-  --metadata link-citations=true \
-  --metadata title="${CHAPTER}"
-
-echo "Success: $OUTPUT_FILE"
+echo "Wrote $OUTPUT"
