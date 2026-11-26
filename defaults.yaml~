@@ -1,5 +1,7 @@
+variables:
+  title: "What Would It Be Like to Be a Nightwatchman: Upon Value in Large Worlds with Other Minds"
+  title-meta: "Who's Afraid of Red, Yellow, and Blue Paperclips or, Upon Human Non-continuation in Worlds with Other Minds"
 metadata:
-  title: "Who's Afraid of Red, Yellow, and Blue Paperclips; or, Upon Human Non-continuation in Worlds with Other Minds"
   author: "Kanad Chakrabarti"
   date: "August 2026"
   papersize: letter
@@ -22,4 +24,4 @@ top-level-division: chapter
 include-in-header: templates/preamble.tex
 include-before-body: templates/abstract.tex
 citeproc: true
-# csl: https://www.zotero.org/styles/chicago-author-date
+

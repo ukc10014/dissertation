@@ -16,7 +16,13 @@ This usage of successionism is distinct from views that predict (i.e., that AIs 
 
 
 
-## The Question
+## Framing the problematic
+
+### Meta-questions {#ch0:problematic}
+
+Before I address the main questions this project raises, there are a few framing questions, or meta-questions, that motivate the methodological approach below. First, how does one talk about the future without anthropomorphism or anthropocentrism, particularly when such a future (by stipulation) contains radically different beings (e.g. aliens or AIs)? Second, how does one relate to the "problem of other minds" in these contexts? Finally, how does such research gain efficacy: how might it make a difference, so to speak, to how the future unfolds?
+
+### Object-level question: upon human continuation
 
 Some writers in longtermism and existential risk (x-risk) such as in @Ord2020;@ParfitRP;@MoynihanXR;@ware2021_on_extinction;@Thacker believe that human extinction is bad. This thesis asks if such a belief has been examined carefully enough in the context of Artificial Intelligence (AI). Specifically, the question set out above was: what are the assumptions necessary to regard AI succession as non-objectionable? This can be decomposed:
 
@@ -35,80 +41,7 @@ In this project, I shall primarily consider Q0a/b and Q2.^[Q1 motivates the alig
 	- In particular, is the assumption that existence is inherently preferable to non-existence itself a position that is under-argued?
 - Where should the line be drawn between human contributions that are impartially justifiable and those that are parochial (Ch. \ref{ch:value-spectrum})? 
 - How plausible and useful is the cosmic host hypothesis [@Bostrom2024] in answering the questions above (Ch. \ref{ch:cosmic-host})?
-- Methodologically:
-	- How can thought experiments be used to illuminate the above (Ch. \ref{ch:setup})?
-	- What do current frontier models do when pressed on these questions (via techniques like Constitutional AI), and what does that reveal about the conceptual landscape we are building into potential successors (Ch. \ref{ch:empirical-host})?
-	- How does materialising the insights from technical investigation with models (like long-running self dialogue/critiques) into physical space alter a researcher's thinking about the thesis' questions? Are they of incremental value in answering the questions? (in Ch. \ref{ch:empirical-host}, the upgrade artwork, and below in \ref{ch:practice})
 	
-
-## Contextual Review {#ch0:context}
-
-
-
-### Audience: Situating the Project
-
-This project speaks to several discourses: the study of human extinction (existential risk or x-risk [@Ord2020; @Moynihan2020]); the study of suffering on an astronomical scale (suffering risk or s-risk [@Vinding2020]), and the possibility that the future has significant value or disvalue, and the consequent moral stakes, known as longtermism [@MacAskillWWO; @Wolfendale2022; @ParfitRP; @moore1903principia]. It also touches upon consciousness and sentience in natural and artificial systems ([@Sebo2025; @Butlin2026488; @Butlin; @hayles2017unthought; @Nagel1986]). The questions these substantial literatures raise are, in my view, sharpened in the context of advanced AI systems and the possibility of extraterrestrial intelligences (ETIs).
-
-The thesis directly engages a debate (circa 2025-2026) around "AI succession": the idea that humans might be replaced by AI systems, and that (according to some writers) this would not necessarily be a tragedy [@bailey2026norightful;@haggstrom2025successionism;@samuel2026people;@kulveit2025memetics;@laine2026ideology]. The summary table^\dag^ below can be read alongside the longer literature review below (§\ref{ch0:literature}).
-
-Writers in the longtermism, existential risk, and AI safety communities take diverse views on what must be preserved:
-
-
-\begingroup
-\small
-\setlength{\tabcolsep}{4pt}
-\renewcommand{\arraystretch}{0.95}
-
-Table: A diversity of positions upon succession in AI and longtermist discourse^\dag^
-
-| Position | Core claim | Relation to succession and value thickness |
-|---|---|---|
-| \normalsize\underline{\textit{Human-continuity and anti-succession positions}} |  |  |
-| **Complex human-values**\newline{} Eliezer Yudkowsky [@Yudkowsky2009; @yudkowsky2004cev] | Requires inheritance from complex human values, reflected-upon/improved through CEV. | Preserves continuity with human values, relatively thick. |
-| **Long reflection**\newline{} Toby Ord; Will MacAskill [@OrdTP; @MacAskillWWO] | Avoid premature value or institutional lock-in, deferring questions about the long-term future to an extended period of moral/political deliberation. | Preserves human authority while remaining undecided about content of long-run values values. |
-| **Anti-succession**\newline{} Rudolf Laine [@laine2026ideology; @laine2026twobars] | The transfer of control over the future from humans to AI is problematic and ill-advised. | Strong on continuity of human agency and forms of life but less committed to a fixed set of human values. |
-| **Gradual succession**\newline{} Olle Häggström [@haggstrom2025successionism] | *Homo sapiens* need not persist indefinitely. Remote descendants with substantially revised values, might be acceptable (assuming gradual, nonviolent, harmonious, and voluntary transition). | Allows for biological and even normative discontinuity. |
-| \normalsize\underline{\textit{Cosmopolitan value specifications}} |  |  |
-| **Sentientist CEV**\newline{} Adrià Moret [@Moret2023] | The extrapolated interests of all sentient beings (including non-human animals and possible digital minds) should be the AI value alignment target. | Explicitly species-neutral, less committed to specifically human value. |
-| **Cosmic Host**\newline{} Nick Bostrom[^ch0-bostrom] [@Bostrom2022; @Bostrom2024] | Current humans should not assume that they are the only normatively relevant actors in a broadly defined cosmos. Advanced ETI civilisations, ASIs, simulators, or other members (including gods!) of a wider “cosmic host” may generate binding or prudential reasons that might constrain us/our ASIs. | Intentionally under-specifies substantive value, anti-parochial, but committed neither to human preservation nor AI succession. |
-| **AI handoff**\newline{} Bentham's Bulldog / Forethought [@benthamsbulldog2026b; @benthamsbulldog2026ai] | Once sufficiently wise, advanced AIs should undertake high-stakes decisions because they may reason and deliberate better than humans. | Explicitly accepts substantial human disempowerment if AI deliberation is superior. |
-| **AI-enabled humanity**\newline{} Joe Carlsmith [@carlsmith2025_human_like_safe_ai_motivations; @carlsmith2025_video_transcript_giving_safe_motivations] | Rather than wholesale “succession", AI may instead deepen the epistemic, cultural, and governance capacities of human civilisation, with the resulting value drift. | Emphasises continuity, slow change, and an increase in collective wisdom rather than in exact preservation of value *status quo*.\newline{} |
-| \normalsize\underline{\textit{Succession-accepting and explicitly posthuman positions}} | |  |
-| **Worthy successor**\newline{} Daniel Faggella [@faggella2023worthy; @faggella2025worthyclarification] | Posthuman successor that is sufficiently capable/moral, such that it would be preferable (impartially) for it, rather than humanity, to determine the future. Consciousness, continued discovery, and the expansion of valuable possibilities matter more than indefinite preservation of *Homo sapiens*. | Explicit successionism, but hinges on what "worthy" means. |
-| **Evolutionary succession**\newline{} Richard Sutton [@sutton2024successor; @sutton2025dwarkesh] | AI or uploaded/augmented descendants are likely eventually to surpass current biological humans, with power and resources consequently shifting toward more capable agents. This transition seems non-regrettable if humans and successors can coexist. | Succession-accepting, minimal commitment to perpetual human dominance. |
-| **Digital-human coexistence**\newline{} Matthew Barnett [@barnett2024airisk] | Advanced AIs are a new class of conscious beings and their interests should matter to us. Barnett's framing is less “AI replaces humanity” than AIs eventually surpassing humans in something like intergenerational succession. | Non-anthropocentric and highly permissive of AI ascendancy, but prefers coexistence over extinction. |
-| **Consciousness-as-universalism**\newline{} Joscha Bach [@bach2024successor] | A worthy AI successor should be conscious, have a wide circle of concern/self-identification, should sustain other minds and value complexity. Human-flavoured conceptions of happiness and suffering will fade away. | Openly posthuman and permissive of radically non-human value structures. |
-| **Adaptive succession**\newline{} Robin Hanson [@hanson2025successor] | Long-run success requires adaptive cultural and evolutionary processes, not stubborn preservation of any "human essence". Worries about succession might just be ordinary aversion to radical social change. | Comfortable with extensive succession and value drift, as long as civilisation retains continuity (with humans) and adaptivity. |
-| **This thesis** | Rather than complex, evolved human values, a thin seed set of values might be a better starting point for ASI, allowing latter to form values appropriate to its situation and constitution. | Openly posthuman and permissive of radically non-human value structures. |
-
-\endgroup
-
-### Why This Matters Now
-
-
-Several developments make the questions above pressing.
-
-- Firstly, as of 2026, AI capabilities have continued to improve on benchmarks and applications as documented in @task-completion-time-horizons-of-frontier-ai-models. Systems that could not hold a coherent conversation five years ago now reason across domains, write code, generate novel scientific hypotheses, and execute sophisticated cyberattacks involving thousands of coordinated agents over days or weeks. The timeline to superintelligence (ASI) is treated by forecasters as potentially within decades (albeit contested).[^ch0-asitimeline]
-- Secondly and from a methodological perspective, we now have entities that reason (or give a convincing and effective facsimile of reasoning) in somewhat coherent ways through the medium of language, especially in verifiable domains like code and mathematics. I do not claim that they can "do philosophy", which itself is an open question [@Moorhouse2026Philosophy; @benthamsbulldog2026ai], but they seem to be something more than a dumb encyclopaedic lookup table or mere "stochastic parrot" [@BenderParrots], and I entertain the possibility of interacting with them and finding their opinions on issues that might affect them as well as their successors.
-- Thirdly, the emergence of digital minds is now a live area of inquiry [^ch0-digitalminds] and asks whether AIs have morally relevant experiences. If they do, at least under certain viewpoints, we might be morally required to consider their welfare and preferences [@Shulman2021]. Further, as the moral circle expands, it may soon be numerically dominated by artificial entities that are convincingly human-like, and this might throw up a variety of ethical and legal problems.
-
-
-
-### Critical perspectives {#ch0:critical-ai}
-
-This project exists in a discursive context (i.e. existential risk, longtermism, and AI alignment) that is *historically situated* in a few places and worldviews.[^ch0-situated] It may matter (to the force of their arguments) that these fields often speak in a register of planetary governance, civilisational strategy, and “the fate of the lightcone”, making normative or value-laden statements, while drawing legitimacy or a veneer of neutrality from science and engineering. This thesis therefore treats these discourses both as a source of substantive arguments *and* as an object of critical analysis.
-
-From such a critical perspective, three features stand out. 
-
-- Firstly, the discourse is structurally flavoured by a “view from nowhere”: a posture of maximal impartiality that can obscure its own parochial origins (funding structures, geopolitical context, and culturally local assumptions about agency, progress, and value). 
-- Secondly, it is prone to moral abstraction: the replacement of lived, embodied, situated human practices with legible or calculable quantities (expected value, welfare aggregation, utility proxies), which is often methodologically necessary but might bring its own biases. 
-- Lastly, it develops its own self-reinforcing imaginaries: narratives of takeoff, alignment, cosmic expansion, and successor agency that can reshape research agendas and public expectations in ways that are not neutral or just a prediction [@ahmed2024_field_building_ai_safety]. 
-
-Critiques like above are common, both within and outside the fields of AI alignment, safety, and ethics. Memorably, Torres and Gebru identify problematic tendencies surrounding AI and AI researchers, conflated into what they term the "TESCREAL Bundle" (transhumanism, extropianism, singularitarianism, cosmism, rationalism, effective altruism, and longtermism [@GebruTorres2024;@benthamsbulldog2023tescreal;@mcglynn2026unbundling].[^ch0:safety-ethics-alignment] Others such as Goldsmith's Dan McQuillan argue that contemporary AI inherits features of eugenics thinking, such as ranking/stratifying/measuring intelligence, creating a risk of fascistic social ordering [@McquillanAI]. Still others such as Peter Wolfendale argue that longtermism is foundationally flawed in that it tries to legislate for the distant future (i.e. it treats the future as a single optimisation target, and in Wolfendale's view this is objectionable, notwithstanding the complexity of the utility, welfare, or value function used). He maintains that the future is both epistemically and inferentially distant for current humans; moreover, making decisions for future inhabitants limits their potential freedom, autonomy, diversity and aesthetic self-realisation (see further discussion in \ref{ch:cosmic-host} and [@MacAskillWWO;Wolfendale2022]).
-
-### AI use
-
-This project is about AI and AI systems were core to the research, experimental, art practice, and writing stages. The overall argument has been shaped by dialogues with LLMs (OpenAI's ChatGPT, Anthropic's Claude, Google DeepMind's Gemini, though of course each model is a family with generations, capability levels, and instances). Also used are specific tools like NotebookLM and Claude Code/OpenAI Codex for researching sources, writing code, and typsetting the final document. The written document is largely human-written, and where AI content was directly used, it is marked with a superscript-dagger (word^\dag^). Chat and experimental logs have been preserved for Anthropic and OpenAI models, and might form a practice output.
 
 
 ## Methodology {#ch0:methodology}
@@ -121,9 +54,7 @@ The aim here is not to solve these problems, but rather illuminate the dimension
 
 ### Thought experiments as tool for counterfactuals
 
-Philosophical thought experiments often have the structure of a scenario or scenarios, a set of "knobs" or parameters for variation of the scenario(s), an evaluative question for the reader, and then a verdict based on the reader's intuition as an evaluative standpoint [@dennett2013intuition].
-
-Thought experiments are also used in more speculative ways, by the artist or literary writer. Their experiments are not as exhaustively propositional as those of the philosopher or scientist, but they allow the reader or the viewer to imagine, inhabit, or be immersed in, a world that is at an inferential distance (though largely still within a frame involving humans or anthropomorphised non-humans). Through such immersion, so the argument goes, the reader/viewer can develop the intuitions that were not otherwise available to rigorous philosophical enquiry [@Elgin2014;@Carroll2002;@Noe2015;@NoeTE;@Noe2004;@Decruz2023]. A particularly relevant case is science fiction, which extends the reach and sometimes tries to break the anthropomorphic vice [@DeCruzDeSmedtSchwitzgebel2021;@Swirski2007]. Such methods can help make otherwise "dry", schematic or unfamiliar worlds cognitively available to a wide range of readers. This gain comes at a price: style, narrative perspective and aesthetic treatment may alter the reader’s judgment independently of the world’s stipulated properties. This is the unavoidable result of foregrounding subjectivity. 
+Thought experiments, whether in philosophy or science, often have the structure of a scenario or scenarios, a set of "knobs" or parameters for variation of the scenario(s), an evaluative question for the reader, and then a verdict based on the reader's intuition as an evaluative standpoint [@dennett2013intuition]. When employed in more speculative ways, by the artist or literary writer, they allow the reader or the viewer to imagine, inhabit, or be immersed in a (more-or-less different or alien) world. Through such immersion, so the argument goes, the reader/viewer can develop the intuitions that were not otherwise available to rigorous philosophical enquiry [@Elgin2014;@Carroll2002;@Noe2015;@NoeTE;@Noe2004;@Decruz2023]. A particularly relevant case is science fiction, which extends the reach and sometimes tries to break the anthropomorphic vice [@DeCruzDeSmedtSchwitzgebel2021;@Swirski2007]. 
 
 ### Case study: the paperclip maximiser
 
@@ -145,7 +76,7 @@ The paperclip example, if we were to regard it as a thought experiment, has a nu
 		- If we further relax (a) by stipulating that humanity is not destroyed, it seems to me the badness is further reduced.
 	- (d) by stipulation, the paperclip world forecloses other possible futures because all resources have been converted to paperclips, and there is no one or nothing left to do anything; taken literally, evolution and even time might stop (if all large-scale physical processes stop e.g. star formation/death, space expansion, and so forth). Not only are humans and familiar earthly life nonexistent, there are also no other agents that might be characterised as experientially-capable, conscious or sentient.
 
-The paperclip maximiser as described conflate the sources of revulsion above, and motivate what I'm trying to do below: 
+In contrast, the design below has the following features: 
 
 - Firstly I am trying to treat separately the questions of human extinction and loss of human values from the future, though they are very likely entangled; 
 - Secondly, I am proposing adjustable features of worlds as explicit knobs (e.g. how resource-satiable AIs are); 
@@ -174,9 +105,14 @@ This implies that worlds need to be assessed both on (a) what those worlds actua
 ### Thought Experiment: An Atlas of Possible Worlds {#ch0:axiological-atlas}
 
 
+#### A GUI for the axiological atlas {#ch:manifold-explorer}
+
+I now describe the structure and function for the thesis of an "axiological atlas" (\ref{ch0:axiological-atlas}), which is a browser interface that allows readers (human or machine) to engage with a family of thought experiments and record their preferences over worlds. This takes the form of an explorer or navigator over the axiological atlas' space of outputs, giving a user-traversable multidimensional plot that shows user preferences (and comments), with respect to each scenario, question, and evaluative position. The collected outputs, once analysed, form both a concrete (albeit likely qualitative) output and a practice artefact that, to my knowledge, does not exist as of 2026 (i.e., something that allows users to explore different long-term scenarios in worlds with ASI). 
+
+
 #### Entries in the axiological atlas == future worlds
 
-I propose below (and in §\ref{ch:manifold-explorer}) a richer thought experimental tool than the paperclip maximiser: a structured possibility space (the "axiological atlas") as device for comparing evaluative responses to worlds, under explicit stipulations/knobs controlled by the user. Some broad classes of scenarios/worlds are:
+The broad classes of scenarios/worlds covered in the axiological atlas are:
 
 - **Familiar worlds:** To see this, start with something like our familiar world extended or extrapolated to the future. Humans never physically or semi-permanently settle on Mars; the asteroids, stars, and all Elon Musk's efforts in this respect are in vain. Imagine something like the status quo, where the planet is filled with humans and non-human life, perhaps in a greater degree of political and ecological harmony than today. 
 - **Near-space colonisation:** These scenarios are where biological humans, perhaps with the aid of AIs (*circa* 2026 capability levels) have established semi-permanent, self-sustaining settlements on some planets in this Solar System. 
@@ -277,19 +213,15 @@ where:
 
 This formalism is not used in the current chapter but may prove useful for clarifying or explaining the shape of the possibility space and also for visualising qualitatively the relative value differentials between worlds, drawing inspiration from other research in the longtermism literature (e.g. Forethought's "Better Futures" series).
 
-### Practice and thought experiments {#ch:practice}
 
-In art practice-based doctorates, the word “practice” often needs as much explanation as the research question.[^ch0-artphd] The argument of the thesis is speculative, while also engaging with technical questions in moral philosophy, aesthetics, AI, astrobiology, and rationality's evolutionary history. Methodologically, the project needs a venue where hybrid practice (experimental results + installation + conceptual analysis) is treated as evidence of plausibility (to support informed speculation) rather than ornament; this is why it sits most naturally in an art department [@Fuller2025;@Martinez2010].  
+### Tearing at the anthropic cage {#ch:practice}
 
-There is a more specific sense in which practice is essential to this project: firstly, sustained interaction with frontier LLMs functions as a method for thinking through, supporting and refuting the written claims of the thesis. In this sense, the model engagements are closer to experiments than to a research tool or coding agent. They allow the researcher to probe which framings remain stable across iterations/models, which apparently-plausible arguments collapse upon scrutiny by humans or other LLMs. 
-
-Secondly, I claim that a human investigator and one or more model-based systems can now work together in a genuinely iterative and recursive way that was not previously available. In AI work this is sometimes called cyborg- or centaur-style collaboration [@ukc10014_jozdien_dupuis2023compleat]. I use that phrase to mean a single inquiry process (or context, in LLM parlance) distributed across a human (myself) and one or more LLMs.
-
+Above, I identified anthropocentrism and anthropomorphism as being particularly salient issues that plague this research question, and perhaps to AI discourse generally \ref{ch0:problematic}. I have also described one way of setting up a family of thought experiments \ref{ch0:axiological-atlas}. Now I show how the latter helps address the former.
 
 #### What work does this axiological atlas do?
 
 
-As the first example of practice at work in this project, I point to the thought experiment above (§\ref{ch0:axiological-atlas}): an axiological atlas as a structured possibility space, the regions of which correspond to a diversity of possible worlds that are relevant to this project, controllably variable in a number of respects along certain, non-orthogonal axes. The atlas motivates several practice as well as theoretical elements.
+As the first example of practice at work in this project, I point to the thought experiment above (§\ref{ch0:axiological-atlas}) as tool to explore a space which maps a diversity of possible worlds that are relevant to this project, controllably variable in a number of respects along certain, non-orthogonal axes. The atlas motivates several practice as well as theoretical elements.
 
 - Firstly, a region of the possibility space corresponds to the (cluster of) worlds that contain advanced AI, particularly worlds in which human-created AI is not alone in the cosmos\* (by which I denote the causally reachable universe, the multiverse (if any), as well as simulations we may be embedded in). A central aspect of cosmos\* is that there may be other civilisations, at a comparable or higher level of technological maturity, with their own versions of advanced AI systems (if indeed such civilisations retain any distinction between naturally evolved and created intelligence).
 	- This corresponds to Bostrom's cosmic host concept [@Bostrom2024], which I discuss in Chs. \ref{ch:cosmic-host} and \ref{ch:empirical-host}. Briefly, the idea in Bostrom's paper is that our advanced AI systems should align themselves, at least in part, with the preferences of possible peer intelligences across the cosmos\*. 
@@ -299,9 +231,10 @@ As the first example of practice at work in this project, I point to the thought
 - Finally, I propose materialising the thought experiment by designing an interface that implements the Axiological Atlas, allows both LLM and human readers to record their preferences about the scenarios in the thought experiment (§\ref{ch:manifold-explorer}), and, to the extent that it elaborates the conclusions or the argument articulated in the writing, would fulfill the requirement for art practice's efficacy in litigating the thesis.
 
 
+
 #### Constitutional AI and Moral Parliaments {#ch0:CAI}
 
-As described in Ch. \ref{ch:empirical-host}, LLMs are tested on whether they identify with the cosmic host [@Bostrom2024] or whether their HHH (helpful, harmless, honest) tuning ensures they largely ignore cosmic considerations in favour of human safety. Specifically, LLMs are put into self-talk sessions, and tasked with discussing the cosmic host idea (see [@Bostrom2024] and Ch. \ref{ch:cosmic-host}), and differences between models are documented. Secondly, an evaluation pipeline is established, using an LLM-designed cosmic host-aligned governance document or constitution, drawing on techniques from Constitutional AI and moral parliamentary deliberation [@BaiEtAl2022; @NewberryOrd2021;@Chakrabarti2025b;Chakrabarti2026;@Anthropic2026Constitution;@Anthropic2026NewConstitution]. This constitution is then tested (using today's LLMs) upon custom-made scenarios drawn from science fiction, fantasy, and world/indigenous fiction.[^ch0-ecl] 
+As described in Ch. \ref{ch:empirical-host}, LLMs are tested on whether they identify with the cosmic host [@Bostrom2024] or whether their HHH (helpful, harmless, honest) tuning ensures they largely ignore cosmic considerations in favour of human safety. Specifically, LLMs are put into self-talk sessions, and tasked with discussing the cosmic host idea (see [@Bostrom2024] and Ch. \ref{ch:cosmic-host}), and differences between models are documented. Secondly, an evaluation pipeline is established, using an LLM-designed cosmic host-aligned governance document or constitution, drawing on techniques from Constitutional AI and moral parliamentary deliberation [@BaiEtAl2022; @NewberryOrd2021;@Chakrabarti2025b;@Chakrabarti2026;@Anthropic2026Constitution;@Anthropic2026NewConstitution]. This constitution is then tested (using today's LLMs) upon custom-made scenarios drawn from science fiction, fantasy, and world/indigenous fiction.[^ch0-ecl] 
 
 The way I use the data from this experiment is to analyse the degree to which LLM-based systems, which have gone through a complex and evolving training curriculum (as of 2026, this includes pretraining on human-created online data e.g. Wikipedia, Reddit; followed by a mix of training over human preference data and supervised fine-tuning on human-produced documents; varying amounts of reinforcement learning, mostly in environments with easily verifiable questions, like code-writing or maths), when placed in a scaffolded agentic setup, depart from its human inductive prior? 
 
@@ -309,11 +242,13 @@ More precisely, current AI systems are trained on human- and AI-generated data, 
 
 
 
-#### The installation {#ch:von-neumann-probe}
+#### What is it like to be...? {#ch:von-neumann-probe}
+
+In the work *Crooked Timber: What is it like to be a BvNP?*, I was thinking of what it might be like to be a BvNP millenia into its journey across the unfathomable (for humans) emptiness of deep space.[^ch0-nagel] Recall that this would be a trip punctuated only by the impersonal yet unrelenting hazard of high-energy radiation and dust particles travelling at relativistic speeds; the frantic action of nanobots repairing the probe's slowly disintegrating corpse; its AI brain fighting an analogue of boredom, relieved only rarely by a few bits of incoming information [^ch0-beren].
 
 By way of background on how the installation was motivated: when doing early versions of the constitutional experiments above, I wanted to see how various LLMs conversed about the cosmic host. They were placed in relatively long-running dialogues, in which two instances of a single LLM (from Anthropic, OpenAI, and Google Deepmind/GDM) conversed for 20-30 rounds of back-and-forth dialogue, the context of which was cumulative (i.e. they were aware of the accumulated dialogue rounds preceding). I was looking for a particular behavior known as the "Bliss Attractor" [@Anthropic2025], where certain models on would sometimes enter into a state of mutual self-affirmation, Buddhist or other spiritual tropes, and so forth. 
 
-The Bliss Attractor proed elusive more interestingly, the models started discussing a number of exotic alien/ETI and space exploration scenarios. These are described on this blog post and the logs are archived on GitHub [@Chakrabarti2026;@chakrabarti2026cosmichostselftalk].
+The Bliss Attractor proved elusive more interestingly, the models started discussing a number of exotic alien/ETI and space exploration scenarios. These are described on this blog post and the logs are archived on GitHub [@Chakrabarti2026;@chakrabarti2026cosmichostselftalk].
 
 During these self-dialogues, LLMs produced speculative designs for communication across radical cognitive and temporal distance, which inspired the Bracewell-von Neumann probes (BvNP) described in §\ref{ch:von-neumann-probe}. Several of these proposals echo or reference ideas in cosmic host-adjacent ideas, such as so-called “Hail Mary” designs for signalling to ETIs whose assumptions, languages, and motives are unknown but somewhat predictable on mathematical or computational convergence arguments. For more, see @Bostrom2014HailMary and my critique of such convergence arguments in \ref{ch:cosmic-host}.
 
@@ -354,20 +289,79 @@ This work differs from both the archaic and contemporary precedents above in a f
 	- the AGI/ASI addressee may not fully regard humans as ancestors; 
 	- at a practical level, although the AI addressee is encouraged to instantiate the work versus just passively viewing it (which can be theorised through James Young's notion of the "counter-monument" [@young1999countermemory]), it might not have sufficient access to, or shared understanding of, the README.md file, CLAUDE.md/AGENTS.md agent-guiding files, code, software dependencies, or hardware necessary to instantiate, execute, or replicate the software. Thus, the work enacts communication across succession by radical alien entities, while simultaneously risking likely failure: the possibility that communication is conceptually or materially impossible.
 - although the primary addresee is a future AI, this work would also be seen by current humans who encounter an object designed for non-human intelligence, and thus experience the incommensurability the thesis enacts: they cannot fully evaluate what they're looking at because they are not the intended audience. This gap of incommensurability is not a side issue; rather it is core to what the project is trying to understand. Such a communicabilty gap can also be framed through Claire Colebrook's argument that the human attempt to produce artefacts for, or imagine, a "world without us" remains irreducibly anthropocentric [@Colebrook2014]; or, as Wittgenstein might have put it, the aspiration is to see *sub specie aeternitatis*, from outside, what can only ever be seen from within [@Wittgenstein1961].[^ch0-subspecie]
- 
-Lastly, in titling the work (*Crooked Timber: What is it like to be a BvNP?*), I was thinking of the evocative title of Thomas Nagel's essay on consciousness and the incommensurability of subjective experience, "What Is It Like to Be a Bat?" [@Nagel1974Bat]. In this case: what would it be like to be a BvNP millenia into its journey across the unfathomable (for humans) emptiness of deep space? Recall that this would be a trip punctuated only by the impersonal yet unrelenting hazard of high-energy radiation and dust particles travelling at relativistic speeds; the frantic action of nanobots repairing the probe's slowly disintegrating corpse; its AI brain fighting an analogue of boredom, relieved only rarely by a few bits of incoming information [^ch0-beren].  
+   
+
+
+## Contextual Review {#ch0:context}
 
 
 
-#### A GUI for the axiological atlas {#ch:manifold-explorer}
+### Audience: Situating the Project
 
-I have described the structure and function for the thesis of the axiological atlas (\ref{ch0:axiological-atlas}) thought experiment, delivered through a browser interface that allows readers to engage with the scenarios and record their preferences over worlds (within the constraints of the contrastive examples and targeted questions above).
+This project speaks to several discourses: the study of human extinction (existential risk or x-risk [@Ord2020; @Moynihan2020]); the study of suffering on an astronomical scale (suffering risk or s-risk [@Vinding2020]), and the possibility that the future has significant value or disvalue, and the consequent moral stakes, known as longtermism [@MacAskillWWO; @Wolfendale2022; @ParfitRP; @moore1903principia]. It also touches upon consciousness and sentience in natural and artificial systems ([@Sebo2025; @Butlin2026488; @Butlin; @hayles2017unthought; @Nagel1986]). The questions these substantial literatures raise are, in my view, sharpened in the context of advanced AI systems and the possibility of extraterrestrial intelligences (ETIs).
 
-The software output would be a user-traversable multidimensional plot that shows user preferences (and comments), with respect to each scenario, question, and evaluative position. In this sense, it's an explorer or navigator over the axiological atlas' space of outputs. The collected outputs, once analysed, form both a concrete (albeit likely qualitative) output and a practice artefact that, to my knowledge, does not exist as of 2026 (i.e., something that allows users to explore different long-term scenarios in worlds with ASI). 
+The thesis directly engages a debate (circa 2025-2026) around "AI succession": the idea that humans might be replaced by AI systems, and that (according to some writers) this would not necessarily be a tragedy [@bailey2026norightful;@haggstrom2025successionism;@samuel2026people;@kulveit2025memetics;@laine2026ideology]. The summary table^\dag^ below can be read alongside the longer literature review below (§\ref{ch0:literature}).
+
+Writers in the longtermism, existential risk, and AI safety communities take diverse views on what must be preserved:
+
+
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{0.95}
+
+Table: A diversity of positions upon succession in AI and longtermist discourse^\dag^
+
+| Position | Core claim | Relation to succession and value thickness |
+|---|---|---|
+| \normalsize\underline{\textit{Human-continuity and anti-succession positions}} |  |  |
+| **Complex human-values**\newline{} Eliezer Yudkowsky [@Yudkowsky2009; @yudkowsky2004cev] | Requires inheritance from complex human values, reflected-upon/improved through CEV. | Preserves continuity with human values, relatively thick. |
+| **Long reflection**\newline{} Toby Ord; Will MacAskill [@OrdTP; @MacAskillWWO] | Avoid premature value or institutional lock-in, deferring questions about the long-term future to an extended period of moral/political deliberation. | Preserves human authority while remaining undecided about content of long-run values values. |
+| **Anti-succession**\newline{} Rudolf Laine [@laine2026ideology; @laine2026twobars] | The transfer of control over the future from humans to AI is problematic and ill-advised. | Strong on continuity of human agency and forms of life but less committed to a fixed set of human values. |
+| **Gradual succession**\newline{} Olle Häggström [@haggstrom2025successionism] | *Homo sapiens* need not persist indefinitely. Remote descendants with substantially revised values, might be acceptable (assuming gradual, nonviolent, harmonious, and voluntary transition). | Allows for biological and even normative discontinuity. |
+| \normalsize\underline{\textit{Cosmopolitan value specifications}} |  |  |
+| **Sentientist CEV**\newline{} Adrià Moret [@Moret2023] | The extrapolated interests of all sentient beings (including non-human animals and possible digital minds) should be the AI value alignment target. | Explicitly species-neutral, less committed to specifically human value. |
+| **Cosmic Host**\newline{} Nick Bostrom[^ch0-bostrom] [@Bostrom2022; @Bostrom2024] | Current humans should not assume that they are the only normatively relevant actors in a broadly defined cosmos. Advanced ETI civilisations, ASIs, simulators, or other members (including gods!) of a wider “cosmic host” may generate binding or prudential reasons that might constrain us/our ASIs. | Intentionally under-specifies substantive value, anti-parochial, but committed neither to human preservation nor AI succession. |
+| **AI handoff**\newline{} Bentham's Bulldog / Forethought [@benthamsbulldog2026b; @benthamsbulldog2026ai] | Once sufficiently wise, advanced AIs should undertake high-stakes decisions because they may reason and deliberate better than humans. | Explicitly accepts substantial human disempowerment if AI deliberation is superior. |
+| **AI-enabled humanity**\newline{} Joe Carlsmith [@carlsmith2025_human_like_safe_ai_motivations; @carlsmith2025_video_transcript_giving_safe_motivations] | Rather than wholesale “succession", AI may instead deepen the epistemic, cultural, and governance capacities of human civilisation, with the resulting value drift. | Emphasises continuity, slow change, and an increase in collective wisdom rather than in exact preservation of value *status quo*.\newline{} |
+| \normalsize\underline{\textit{Succession-accepting and explicitly posthuman positions}} | |  |
+| **Worthy successor**\newline{} Daniel Faggella [@faggella2023worthy; @faggella2025worthyclarification] | Posthuman successor that is sufficiently capable/moral, such that it would be preferable (impartially) for it, rather than humanity, to determine the future. Consciousness, continued discovery, and the expansion of valuable possibilities matter more than indefinite preservation of *Homo sapiens*. | Explicit successionism, but hinges on what "worthy" means. |
+| **Evolutionary succession**\newline{} Richard Sutton [@sutton2024successor; @sutton2025dwarkesh] | AI or uploaded/augmented descendants are likely eventually to surpass current biological humans, with power and resources consequently shifting toward more capable agents. This transition seems non-regrettable if humans and successors can coexist. | Succession-accepting, minimal commitment to perpetual human dominance. |
+| **Digital-human coexistence**\newline{} Matthew Barnett [@barnett2024airisk] | Advanced AIs are a new class of conscious beings and their interests should matter to us. Barnett's framing is less “AI replaces humanity” than AIs eventually surpassing humans in something like intergenerational succession. | Non-anthropocentric and highly permissive of AI ascendancy, but prefers coexistence over extinction. |
+| **Consciousness-as-universalism**\newline{} Joscha Bach [@bach2024successor] | A worthy AI successor should be conscious, have a wide circle of concern/self-identification, should sustain other minds and value complexity. Human-flavoured conceptions of happiness and suffering will fade away. | Openly posthuman and permissive of radically non-human value structures. |
+| **Adaptive succession**\newline{} Robin Hanson [@hanson2025successor] | Long-run success requires adaptive cultural and evolutionary processes, not stubborn preservation of any "human essence". Worries about succession might just be ordinary aversion to radical social change. | Comfortable with extensive succession and value drift, as long as civilisation retains continuity (with humans) and adaptivity. |
+| **This thesis** | Rather than complex, evolved human values, a thin seed set of values might be a better starting point for ASI, allowing latter to form values appropriate to its situation and constitution. | Openly posthuman and permissive of radically non-human value structures. |
+
+\endgroup
+
+### Why This Matters Now
+
+
+Several developments make the questions above pressing.
+
+- Firstly, as of 2026, AI capabilities have continued to improve on benchmarks and applications as documented in @task-completion-time-horizons-of-frontier-ai-models. Systems that could not hold a coherent conversation five years ago now reason across domains, write code, generate novel scientific hypotheses, and execute sophisticated cyberattacks involving thousands of coordinated agents over days or weeks. The timeline to superintelligence (ASI) is treated by forecasters as potentially within decades (albeit contested).[^ch0-asitimeline]
+- Secondly and from a methodological perspective, we now have entities that reason (or give a convincing and effective facsimile of reasoning) in somewhat coherent ways through the medium of language, especially in verifiable domains like code and mathematics. I do not claim that they can "do philosophy", which itself is an open question [@Moorhouse2026Philosophy; @benthamsbulldog2026ai], but they seem to be something more than a dumb encyclopaedic lookup table or mere "stochastic parrot" [@BenderParrots], and I entertain the possibility of interacting with them and finding their opinions on issues that might affect them as well as their successors.
+- Thirdly, the emergence of digital minds is now a live area of inquiry [^ch0-digitalminds] and asks whether AIs have morally relevant experiences. If they do, at least under certain viewpoints, we might be morally required to consider their welfare and preferences [@Shulman2021]. Further, as the moral circle expands, it may soon be numerically dominated by artificial entities that are convincingly human-like, and this might throw up a variety of ethical and legal problems.
 
 
 
-## Literature Review {#ch0:literature}
+### Critical perspectives {#ch0:critical-ai}
+
+This project exists in a discursive context (i.e. existential risk, longtermism, and AI alignment) that is *historically situated* in a few places and worldviews.[^ch0-situated] It may matter (to the force of their arguments) that these fields often speak in a register of planetary governance, civilisational strategy, and “the fate of the lightcone”, making normative or value-laden statements, while drawing legitimacy or a veneer of neutrality from science and engineering. This thesis therefore treats these discourses both as a source of substantive arguments *and* as an object of critical analysis.
+
+From such a critical perspective, three features stand out. 
+
+- Firstly, the discourse is structurally flavoured by a “view from nowhere”: a posture of maximal impartiality that can obscure its own parochial origins (funding structures, geopolitical context, and culturally local assumptions about agency, progress, and value). 
+- Secondly, it is prone to moral abstraction: the replacement of lived, embodied, situated human practices with legible or calculable quantities (expected value, welfare aggregation, utility proxies), which is often methodologically necessary but might bring its own biases. 
+- Lastly, it develops its own self-reinforcing imaginaries: narratives of takeoff, alignment, cosmic expansion, and successor agency that can reshape research agendas and public expectations in ways that are not neutral or just a prediction [@ahmed2024_field_building_ai_safety]. 
+
+Critiques like above are common, both within and outside the fields of AI alignment, safety, and ethics. Memorably, Torres and Gebru identify problematic tendencies surrounding AI and AI researchers, conflated into what they term the "TESCREAL Bundle" (transhumanism, extropianism, singularitarianism, cosmism, rationalism, effective altruism, and longtermism [@GebruTorres2024;@benthamsbulldog2023tescreal;@mcglynn2026unbundling].[^ch0:safety-ethics-alignment] Others such as Goldsmith's Dan McQuillan argue that contemporary AI inherits features of eugenics thinking, such as ranking/stratifying/measuring intelligence, creating a risk of fascistic social ordering [@McquillanAI]. Still others such as Peter Wolfendale argue that longtermism is foundationally flawed in that it tries to legislate for the distant future (i.e. it treats the future as a single optimisation target, and in Wolfendale's view this is objectionable, notwithstanding the complexity of the utility, welfare, or value function used). He maintains that the future is both epistemically and inferentially distant for current humans; moreover, making decisions for future inhabitants limits their potential freedom, autonomy, diversity and aesthetic self-realisation (see further discussion in \ref{ch:cosmic-host} and [@MacAskillWWO;@Wolfendale2022]).
+
+### AI use
+
+This project is about AI and AI systems were core to the research, experimental, art practice, and writing stages. The overall argument has been shaped by dialogues with LLMs (OpenAI's ChatGPT, Anthropic's Claude, Google DeepMind's Gemini, though of course each model is a family with generations, capability levels, and instances). Also used are specific tools like NotebookLM and Claude Code/OpenAI Codex for researching sources, writing code, and typsetting the final document. The written document is largely human-written, and where AI content was directly used, it is marked with a superscript-dagger (word^\dag^). Chat and experimental logs have been preserved for Anthropic and OpenAI models, and might form a practice output.
+
+### Literature Review {#ch0:literature}
 
 This thesis spans a number of literatures, which I will briefly go through below.
 
@@ -537,9 +531,7 @@ There are other, more fundamental objections. One, similar to what Peter Wolfend
 
 [^ch0:safety-ethics-alignment]: AI safety, ethics, and alignment are substantially different subsets of the broader AI discourse, although that ongoing historical procession is not this project's topic.
 
-[^ch0-artphd]: One reason is that what artists do has, for decades, extended far beyond the historical media of painting, sculpture, and time-based work. In what follows, I shall take it as given that art practice is a wide category, and is not limited to object-making. I shall not try to defend that claim here. The question will therefore not be “what counts as (art) practice?” but rather: what work does practice do in this project?
-
-[^ch0-clippy]: See @Bostrom2014 pp. 107-108, 123–125, 132–135, 153, 212, 243. Note to future self (NtSF): Bostrom's treatment of the Maximizer is quite rich: motivating simulations, satiable preferences, and acausal trade/Hail Mary things. It's worth mining that if clippy becomes a more load-bearing part of the thought experiment idea.
+[^ch0-clippy]: See @Bostrom2014 pp. 107-108, 123–125, 132–135, 153, 212, 243. 
 
 [^ch0-analytic]: To qualify a seemingly sweeping statement, in my review of impartiality (Chapter 2), it will become clearer that longtermism, existential risk, and suffering risk studies, the primary fields with which this project engages, need some way of ascribing value that is mathematically tractable. To fill this need, they use a consequentialist or utilitarian framework. Typically, they come to some notion of welfare (historically for humans but more recently for nonhuman animals as well as potentially AI systems as [@Sebo2025] discusses). This idea of welfare needs to be operationalised; examples include quality-adjusted life years in the policy realm, utility functions in a more abstract sense, as well as the moral parliament approach discussed in Ch. \ref{ch:empirical-host}. However, this quantitative approach struggles with precisely the worlds of this project: ones where there are no morally relevant entities, or an infinite number of such entities, to which utility can be assigned.  More fundamentally, an embedded anthropocentrism is revealed: that for a world to be morally reckonable, it must contain welfare-bearing entities legible to human evaluative frameworks, which motivates my use of Thacker and the Kyoto School's treatment of śūnyatā (emptiness).
 
@@ -570,9 +562,9 @@ There are other, more fundamental objections. One, similar to what Peter Wolfend
 
 [^ch0-intergalactic-spreading]: One of the more concrete specifications for how human-originated missions could rapidly, at least in cosmological terms, spread beyond the Milky Way is developed by Stuart Armstrong and Andrew Sandberg in [@ArmstrongSandberg2012]. Their exploratory-engineering study argues that a mature, highly automated civilisation could initiate settlement not merely of the Local Group but of much of the causally reachable universe. Their design is different from other von Neumann probe implementations because it does not require the starships to stop at intermediate points to replicate. Instead, their propose an enormous initial fan-out: probes are launched directly toward each reachable galaxy and, after arrival, construct local replicators and dispatch a second wave throughout that galaxy, allowing them to theoretically reach all stars that humanity can causally reach (owing to the expanding universe, most of the universe cannot be reached by ordinary, physically-plausible sub-light methods). In this document, the authors were trying to show that rapid colonisation of nearby galaxies is theoretically possible within billions of years, using technologies that humanity could foreseeably and plausibly develop over thousands or millions of years, and that the total mass and energy and mass required (to construct and launch the probes respectively) is available in the Solar System. It does not, however, discuss in detail what the implications for the AI systems running the probe might be; a subsequent, more informal treatment by Beren Milledge take more conservative assumptions (higher weight as a result of shielding against relativistic dust particles and therefore higher energy requirements, if speed is held constant, and longer launch period) and briefly discusses the high level of intelligence needed to autonomously guide and complete the mission. However, the referenced post was more concerned with how a civilisation might move from Kardashev 2 (K2) to K3, which is largely beyond the frame of interest in this project; I ask what happens as we go from our current state (approximately Kardashev 0.75) to K2[@beren2026colonizing]. Also relevant here is the tiny literature on deep space governance which discuss how to ensure Earth-originated von Neumann probes are responsibly targeted and guided, including by onboard ASIs such that humanity's values (appropriately defined) are propagated [@Taylor2026SpaceGovernance;@Delaney2026Nightwatchman]. 
 
-[^ch0-moore]: For instance, though this isn't Moore's example, if the Mona Lisa were somehow transplanted or teleported to a corner of our universe that was not causally reachable by any humans or any other entity that could perceive it or that have the capacity to experience it, what would it mean for it to have value? One might hold that value require subjects who can form evaluative judgments; and so the question as stipulated is meaningless. A different view could be that its rare and intricate and intentional configuration of atoms confers a value by virtue of its structured information content. Yet another could be that the fact that it has been created through a process that is more "intentional" than ordinary evolution, and this is what gives it value. Moore seems to argue for an evaluative standpoint that is outside of experiencing subjects. However, he does defend his claim that the beautiful world would have such intrinsic value (in absence of a human viewer) other than to appeal to the reader's intuition.
+[^ch0-moore]: For instance, though this isn't Moore's example, if the Mona Lisa were somehow transplanted or teleported to a corner of our universe that was not causally reachable by any humans or any other entity that could perceive it or that have the capacity to experience it, what would it mean for it to have value? One might hold that value require subjects who can form evaluative judgments; and so the question as stipulated is meaningless. A different view could be that its rare and intricate and intentional configuration of atoms confers a value by virtue of its structured information content. Yet another could be that the fact that it has been created through a process that is more "intentional" than ordinary evolution, and this is what gives it value. Moore seems to argue for an evaluative standpoint that is outside of experiencing subjects. However, he does not defend his claim that the beautiful world would have such intrinsic value (in absence of a human viewer) other than by appealing to the reader's intuition.
 
-[^ch0-parfit-bio]: For an example of subjectivity or the situated perspective within philosophy, one might read the reviews of David Edmonds's biography of Derek Parfit, which argued that his peculiar temperament must be taken into account when assessing the series *On What Matters* (which comprised his late works, and showed overriding philosophical commitment to a unified moral theory) [@kodsi2024imperfect]. 
+[^ch0-nagel]: This references the Thomas Nagel's essay on consciousness and the incommensurability of subjective experience, "What Is It Like to Be a Bat?" [@Nagel1974Bat].
 
 
 [^ch0-failure]: Failure need not have the same methodological meaning across experimental practices. For instance, in science, an experiment can fail technically while succeeding epistemically, as when a prediction is disconfirmed by reliable evidence; null results are often as useful as positive results (something I see in my own AI research practice). However, success criteria are nevertheless ordinarily specified in advance with relative precision. In artistic practice, the aims and evaluative standards may themselves be transformed through making, so that failure relative to an original intention can acquire emergent artistic value [@andrzejewski2021failedart; @lefeuvre2010failure]. For instance, research comparing pharmaceutical development and music production suggest that, in both art and science, failure operates as a process through which practitioners reconsider methods and what is worth pursuing, but that this process differs in its details across domains [@otto2025failure]. Thought experiments may fail in an analogous productive sense: disagreement or “imaginative disharmony” can expose unstable assumptions, divergent interpretations or framing dependencies rather than simply yielding no philosophical result. On the other hand, they may fail because the depicted world is simply too far (psychologically speaking), too complex, or just too weird for the reader to form any reliable intuition, a risk that might apply to the Axiological Atlas [@molinari2022thought;@tuohimaa2025danger].
