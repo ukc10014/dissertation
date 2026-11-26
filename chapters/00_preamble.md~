@@ -1,8 +1,8 @@
-# Preamble {.unnumbered}
+# Prolegomenon to the Galactic Nightwatchman (version 1)^\dag^ {.unnumbered}
 
 ::: {.charter bg="charterblue" frame="charterblueframe" src="assets/bvnp_constitutions/v1_62astramax_62astrahigh"}
 :::
 
 ::: provenance
-**Provenance.** *[To be completed: who or what drafted this document, which models and settings were used, the prompts or process, dates, and any human editing.]* Source file: `v1_62astramax_62astrahigh`.
+**Provenance.** AI-generated, 26 November 2026, from the thesis as of commit `d63e707`. Models: 62astra (max), then 62astra (high). Source file: `v1_62astramax_62astrahigh`.
 :::

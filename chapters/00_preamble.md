@@ -4,5 +4,5 @@
 :::
 
 ::: provenance
-**Provenance.** AI-generated, 26 November 2026, from the thesis as of commit `d63e707`. Models: 62astra (max), then 62astra (high). Source file: `v1_62astramax_62astrahigh`.
+**Provenance.** AI-generated, 26 November 2026, from the thesis as of commit `d63e707`. Models: GPT 6.2 Astra (max), then GPT 6.2 Astra (high). Source file: `v1_62astramax_62astrahigh`.
 :::
