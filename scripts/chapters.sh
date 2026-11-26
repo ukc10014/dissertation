@@ -4,6 +4,9 @@
 
 FILES=(
   chapters/00_frontmatter.md
+  chapters/00_preamble.md
   chapters/ch_00_intro.md
   chapters/references.md
+  chapters/zz_appendix_a_thin_values.md
+  chapters/zz_appendix_b_charter.md
 )

@@ -20,15 +20,17 @@ awk '
     sub(/\}.*/, "", s)
     n = s + 0
   }
+  /^\\appendix/ { appendix = 1; n = 0 }
   /^# / {
     if ($0 ~ /\{-\}/ || $0 ~ /\{\.unnumbered\}/) next
     n++
+    num = appendix ? substr("ABCDEFGHIJKLMNOPQRSTUVWXYZ", n, 1) : n
     if (match($0, /\{#[^}]+\}/)) {
       label = substr($0, RSTART + 2, RLENGTH - 3)
       title = $0
       sub(/^# /, "", title)
       sub(/[ \t]*\{#[^}]*\}.*$/, "", title)
-      print FILENAME "\t" n "\t" label "\t" title
+      print FILENAME "\t" num "\t" label "\t" title
     }
   }
 ' chapters/*.md

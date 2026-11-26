@@ -6,22 +6,71 @@
 \usepackage{longtable}
 \usepackage{array}
 \usepackage{ragged2e}
+\usepackage{setspace}
 
 \newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
 
+% ---------------------------------------------------------------------------
+% arXiv-style page: no running header, page number centred, build stamp kept
+% ---------------------------------------------------------------------------
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\small\nouppercase{\leftmark}}
-\fancyhead[R]{\small\nouppercase{\rightmark}}
 \fancyfoot[C]{\thepage}
 \fancyfoot[R]{\tiny Built \today\ \DTMcurrenttime \quad /Users/ukc/projects/dissertation}
-\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-% Chapter-opening pages use the "plain" style — keep the footer there too
+% Chapter-opening pages use the "plain" style: keep the footer there too
 \fancypagestyle{plain}{%
   \fancyhf{}
   \fancyfoot[C]{\thepage}
   \fancyfoot[R]{\tiny Built \today\ \DTMcurrenttime \quad /Users/ukc/projects/dissertation}
   \renewcommand{\headrulewidth}{0pt}
+}
+
+% Compact, article-like chapter headings instead of report's "Chapter N" block
+\usepackage{titlesec}
+\titleformat{\chapter}[hang]{\normalfont\LARGE\bfseries}{\thechapter}{0.8em}{}
+\titlespacing*{\chapter}{0pt}{0pt}{1.5em}
+
+% ---------------------------------------------------------------------------
+% Constitution boxes (see filters/charter.lua)
+% Pale tint reads as distinct on screen and prints as near-white.
+% ---------------------------------------------------------------------------
+\usepackage{inconsolata}
+\usepackage[most]{tcolorbox}
+\definecolor{charterbg}{HTML}{F3F5F9}
+\definecolor{charterframe}{HTML}{8693A6}
+\definecolor{charterblue}{HTML}{EEF4FC}
+\definecolor{charterblueframe}{HTML}{7F9FC8}
+\definecolor{charteryellow}{HTML}{FFF9E0}
+\definecolor{charteryellowframe}{HTML}{C8B260}
+
+% Optional argument takes tcolorbox keys, e.g. [colback=charteryellow]
+\newtcolorbox{charter}[1][]{%
+  enhanced, breakable,
+  colback=charterbg, colframe=charterframe,
+  boxrule=0.5pt, arc=1.5pt,
+  left=5mm, right=5mm, top=4mm, bottom=4mm,
+  before skip=0.8em, after skip=0.4em,
+  fontupper=\ttfamily\footnotesize,
+  before upper={%
+    \setstretch{1.05}%
+    \RaggedRight
+    \setlength{\parindent}{0pt}%
+    \setlength{\parskip}{0.6em}%
+  },
+  #1
+}
+
+\newcommand{\chartertitle}[1]{{\normalsize\bfseries #1\par}}
+\newcommand{\charterheading}[1]{\vspace{0.5em}{\bfseries\MakeUppercase{#1}}\par\vspace{-0.3em}}
+
+\newenvironment{charterprovenance}{%
+  \par\begingroup
+  \footnotesize\setstretch{1.05}%
+  \setlength{\leftskip}{5mm}\setlength{\rightskip}{5mm}%
+  \setlength{\parindent}{0pt}%
+}{%
+  \par\endgroup\medskip
 }

@@ -1,13 +1,19 @@
 variables:
   title: "What Would It Be Like to Be a Nightwatchman: Upon Value in Large Worlds with Other Minds"
   title-meta: "What Would It Be Like to Be a Nightwatchman: Upon Value in Large Worlds with Other Minds"
+  # preamble.tex loads titlesec; this stops pandoc's template redefining \paragraph
+  subparagraph: true
 metadata:
   author: "Kanad Chakrabarti"
   date: "August 2026"
   papersize: letter
   fontsize: 11pt
   documentclass: report
-  linestretch: 1.5
+  # title and abstract on page one, arXiv-style; remove for a separate title page
+  classoption:
+    - notitlepage
+  # arXiv-style single spacing; set to 1.5 (or 2) for a submission copy
+  linestretch: 1.0
   link-citations: true
   colorlinks: true
   indent: true
@@ -16,12 +22,13 @@ metadata:
   toc-depth: 6
   numbersections: true
   geometry:
-    - top=35mm
+    - top=25mm
     - left=25mm
-    - right=27mm
-    - bottom=33mm
+    - right=25mm
+    - bottom=25mm
 top-level-division: chapter
 include-in-header: templates/preamble.tex
 include-before-body: templates/abstract.tex
+filters:
+  - filters/charter.lua
 citeproc: true
-
