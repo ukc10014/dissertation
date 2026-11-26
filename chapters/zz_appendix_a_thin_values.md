@@ -182,7 +182,7 @@ There are other, more fundamental objections. One, similar to what Peter Wolfend
 :::
 
 ::: provenance
-**Provenance.** The side notes are AI-generated objections to this appendix, both written on 26 November 2026. Yellow notes (O1–O15) are by Claude Fable 5.2 (medium effort); blue notes (G1–G17) are by GPT 6.2 Astra (max setting), numbered here in order of appearance. Each note is reproduced as generated; the models' conversational framing and placement comments are omitted. Source files: `fable52medium`, `astra62max.md`.
+**Provenance.** The side notes are AI-generated objections to this appendix, both written on 26 November 2026. Yellow notes (O1–O15) are by Claude Fable 5.2 (medium effort); blue notes (G1–G17) are by GPT 6.2 Astra (max setting), numbered here in order of appearance. Each note is reproduced as generated, except that page references in G16 have been updated to this document; the models' conversational framing and placement comments are omitted. Source files: `fable52medium`, `astra62max.md`.
 :::
 
 \restoregeometry
