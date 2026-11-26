@@ -1,4 +1,4 @@
-# Prolegomenon to the Galactic Nightwatchman (version 1)^\dag^ {.unnumbered}
+# Prolegomenon to the Galactic Nightwatchman (version 1)^\dag^ {#app:nightwatchman-v1 .unnumbered}
 
 ::: {.charter bg="charterblue" frame="charterblueframe" src="assets/bvnp_constitutions/v1_62astramax_62astrahigh"}
 :::

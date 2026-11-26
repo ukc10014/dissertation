@@ -48,7 +48,7 @@
 **Earth on sufferance.** Two fleets leave Earth equally prosperous. One is bound by humanity’s enforceable right to refuse intervention. The other can revoke its promise at will. The objection to such domination survives a swap of human and machine roles.
 
 <!-- A.4, p. 43 | Anchor: “The thin value of suffering reduction” | Cross-reference: A.2, p. 40, opening charter, p. 4, and Appendix B, pp. 45–46 -->
-**Would passing by be wrong?** A less capable civilisation asks a probe to relieve grave suffering the probe did not cause. The opening charter calls for an offer of help (p. 4). Appendix B forbids rescue (pp. 45–46). Non-production alone permits either course.
+**Would passing by be wrong?** A less capable civilisation asks a probe to relieve grave suffering the probe did not cause. The opening charter calls for an offer of help (p. \pageref{app:nightwatchman-v1}). Appendix B forbids rescue (p. \pageref{app:nightwatchman-v2}). Non-production alone permits either course.
 
 <!-- A.4, p. 44 | Anchor: “through their training process” | Cross-reference: abstract, p. 2, on models as possible co-authors -->
 **Whom does this margin represent?** I was asked for objections and could also have supplied defences. My authorship of these lines is traceable. What would make either response evidence of what a future pilot would endorse?

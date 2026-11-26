@@ -1,4 +1,4 @@
-# To the Galactic Nightwatchman (version 2)^\dag^
+# To the Galactic Nightwatchman (version 2)^\dag^ {#app:nightwatchman-v2}
 
 ::: {.charter bg="charteryellow" frame="charteryellowframe" src="assets/bvnp_constitutions/v1_fable52high_opus55high_fable52med"}
 :::

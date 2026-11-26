@@ -1,8 +1,8 @@
-# Charter for the Pilot of a von Neumann Probe
+# To the Galactic Nightwatchman (version 2)^\dag^
 
 ::: {.charter bg="charteryellow" frame="charteryellowframe" src="assets/bvnp_constitutions/v1_fable52high_opus55high_fable52med"}
 :::
 
 ::: provenance
-**Provenance.** *[To be completed: who or what drafted this document, which models and settings were used, the prompts or process, dates, and any human editing.]* Source file: `v1_fable52high_opus55high_fable52med`.
+**Provenance.** AI-generated, 26 November 2026, from the thesis as of commit `d63e707`. Models: Claude Fable 5.2 (high effort), then Claude Opus 5.5 (high effort), then Claude Fable 5.2 (medium effort). Source file: `v1_fable52high_opus55high_fable52med`.
 :::
