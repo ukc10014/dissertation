@@ -10,7 +10,7 @@ In 2026, as LLMs approach human-level performance in domains like coding and mat
 
 What are the assumptions necessary to support the thesis and regard AI succession as non-objectionable?
 
-This usage of successionism is distinct from views that predict (i.e., that AIs will succeed owing to greater capabilities or other reasons), or from versions that argue succession would "good". In this chapter, I shall start by breaking this question into its parts and setting out why this seems uniquely important at the present historical moment. I shall next site the discussion in relevant discourses/audiences (§\ref{ch0:context}); give an overview of the methodology (§\ref{ch0:methodology}); followed by a sketch of a candidate solution to the project's problem (Appendix \ref{ch0:obsolescence-arg}).[^hybrid]
+This usage of successionism is distinct from views that predict (i.e., that AIs will succeed owing to greater capabilities or other reasons), or from versions that argue succession would "good". In this chapter, I shall start by breaking this question into its parts and setting out why this seems uniquely important at the present historical, positioning the discussion in relevant discourses/audiences (§\ref{ch0:context}), and introducing a practice-based methodology (§\ref{ch0:methodology}), followed by a sketch of a candidate solution to the project's problem (Appendix \ref{ch0:obsolescence-arg}).[^hybrid]
 
 
 
@@ -20,27 +20,26 @@ This usage of successionism is distinct from views that predict (i.e., that AIs 
 
 ### Meta-questions {#ch0:problematic}
 
-Before I address the main questions this project raises, there are a few framing questions, or meta-questions, that motivate the methodological approach below. First, how does one talk about the future without anthropomorphism or anthropocentrism, particularly when such a future (by stipulation) contains radically different beings (e.g. aliens or AIs)? Second, how does one relate to the "problem of other minds" in these contexts? Finally, how does such research gain efficacy: how might it make a difference, so to speak, to how the future unfolds?
+Before I address the main questions this project raises, there are meta-questions, that motivate the practice-based methodology below. First, how does one talk about the future without anthropomorphism or anthropocentrism, particularly when such a future (by stipulation) contains radically different beings (e.g. aliens or AIs)? Second, how does one relate to the "problem of other minds" in these contexts? Finally, how does such research gain efficacy: how might it make a difference, so to speak, to how the future unfolds?
 
 ### Object-level question: upon human continuation
 
-Some writers in longtermism and existential risk (x-risk) such as in @Ord2020;@ParfitRP;@MoynihanXR;@ware2021_on_extinction;@Thacker believe that human extinction is bad. This thesis asks if such a belief has been examined carefully enough in the context of Artificial Intelligence (AI). Specifically, the question set out above was: what are the assumptions necessary to regard AI succession as non-objectionable? This can be decomposed:
+Some writers in longtermism and existential risk (x-risk) such as in @Ord2020;@ParfitRP;@MoynihanXR;@ware2021_on_extinction;@Thacker express negative views upon the possibility of human extinction or loss of influence over the future. This project (re-)examines this view in the context of Artificial Intelligence (AI). The valence of AI-related extinction can be analysed through a set of subquestions, as follows:
 
 - Q0a: Would it be bad if humans went extinct in a world with advanced AI?
-- Q0b: Would it be bad if humans did not go extinct, however they had approximately zero influence (provisionally defined as control of cosmic resources of energy and matter) on the future lightcone?
+- Q0b: Would it be bad if humans did not go extinct, however they had approximately zero influence (provisionally defined as control of cosmic resources of energy and matter) on the future?
 - Q1: Can values (or any other general normative preference or commitment) actually be trained (or "loaded" as in @Bostrom2014) into AIs using current or foreseeable methods?
 - Q2: Would it be bad if the thick, relational values that humans are said to hold were not trained into  advanced AI, and instead humans loaded in a thinner set of seed values and allowed AIs to develop their own evaluative framework?
 - Q3: Is it morally defensible for humans to legislate or lock in values for entities, like AI, that (might) have apparent features of rationality or agency, relationality, and perhaps sentience, since these are precisely the features that define (political/ethical) self-determination in today's world?
 
-There are undefined terms above. Below (in §\ref{ch0:definitions}) and in Ch. \ref{ch:setup}, I shall give provisional definitions for terms like "bad", "human beings", "values that humans hold", "advanced AI/superintelligence", "future world", "disappear"/"not present", "thin/thick values".
+There are undefined terms above. In §\ref{ch0:definitions} and in Ch. \ref{ch:setup}, I shall give provisional definitions for terms like "bad", "human beings", "values that humans hold", "advanced AI/superintelligence", "future world", "disappear"/"not present", "thin/thick values".
 
 In this project, I shall primarily consider Q0a/b and Q2.^[Q1 motivates the alignment field, and it motivates this project, but  is (mostly) not my question. Similarly, I substantially leave Q3 to the model welfare literature, even though it motivates the practice element and the stakes of the project.] It will be useful to see how the questions above might further decompose, in slightly more technical terms:
 
 - The analysis below will often invoke a maximally impartial perspective. What does this mean? Is there any philosophical support for adopting such an evaluative standpoint (Chs. \ref{ch:setup}, \ref{ch:value-spectrum}).
-- Some relevant literatures (longtermism and AI safety/alignment) assumes that human continuation is desirable on both species-relative and impartial grounds. What are the strongest justifications, and do they survive scrutiny?
-	- In particular, is the assumption that existence is inherently preferable to non-existence itself a position that is under-argued?
-- Where should the line be drawn between human contributions that are impartially justifiable and those that are parochial (Ch. \ref{ch:value-spectrum})? 
+- Some relevant literatures (longtermism and AI safety/alignment) assumes that human continuation is desirable on both species-relative and impartial grounds. What are the strongest justifications, and do they survive scrutiny? In particular, is the assumption that existence is inherently preferable to non-existence itself a position that is under-argued? Where should the line be drawn between human contributions that are impartially justifiable and those that are parochial (Ch. \ref{ch:value-spectrum})? 
 - How plausible and useful is the cosmic host hypothesis [@Bostrom2024] in answering the questions above (Ch. \ref{ch:cosmic-host})?
+- Practice-as-methodology is woven through the chapters, including this one, and through the AI-generated material that frames the thesis: the [Prolegomenon](#app:nightwatchman-v1) (p. \pageref{app:nightwatchman-v1}), a first charter for the pilot of a von Neumann probe; Appendix \ref{ch0:obsolescence-arg}, the thin values proposal set against objections from two language models; and Appendix \ref{app:nightwatchman-v2}, a second charter for the pilot.
 	
 
 
