@@ -163,6 +163,10 @@ function Div(div)
     return div
   end
 
+  if div.classes:includes('prompts') and is_latex() then
+    return wrap_env('promptbox', div.content)
+  end
+
   if div.classes:includes('provenance') and is_latex() then
     return wrap_env('charterprovenance', div.content)
   end

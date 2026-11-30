@@ -83,23 +83,28 @@ Objections are looked up by id in `src`: a paragraph that opens with bold
 
 local objection_cache = {}
 
-local function objections_from(path)
-  if objection_cache[path] then return objection_cache[path] end
-  local map = {}
+-- Every paragraph that opens in bold is an objection. Its id is the
+-- "O<n>." it opens with if any (Fable's format), otherwise <prefix><n> by
+-- order of appearance (e.g. G1, G2, ... for a file without numbering).
+local function objections_from(path, prefix)
+  local key = path .. '|' .. prefix
+  if objection_cache[key] then return objection_cache[key] end
+  local map, n = {}, 0
   for _, block in ipairs(read_source(path)) do
     if block.t == 'Para' and block.content[1] and block.content[1].t == 'Strong' then
-      local id = pandoc.utils.stringify(block.content[1]):match('^(O%d+)%.')
-      if id then map[id] = block end
+      n = n + 1
+      local explicit = pandoc.utils.stringify(block.content[1]):match('^(O%d+)%.')
+      map[explicit or (prefix .. n)] = { para = block, explicit = explicit ~= nil }
     end
   end
-  objection_cache[path] = map
+  objection_cache[key] = map
   return map
 end
 
 local function sidenotes(div)
   local src = div.attributes.src
   if not src then error('charter.lua: sidenotes div needs src') end
-  local map = objections_from(src)
+  local map = objections_from(src, div.attributes.prefix or 'O')
   local label = div.attributes.label or ''
   local opts = {}
   if div.attributes.bg then table.insert(opts, 'colback=' .. div.attributes.bg) end
@@ -111,10 +116,13 @@ local function sidenotes(div)
   local switch = div.attributes.sync == 'no' and '\\switchcolumn' or '\\switchcolumn*'
   local out = pandoc.Blocks({ pandoc.RawBlock('latex', switch) })
   for id in (div.attributes.ids or ''):gmatch('[^,%s]+') do
-    local para = map[id]
-    if not para then error('charter.lua: no objection ' .. id .. ' in ' .. src) end
-    out:insert(pandoc.RawBlock('latex', '\\begin{sidenote}' .. optstr .. '{' .. label .. '}'))
-    out:insert(para)
+    local entry = map[id]
+    if not entry then error('charter.lua: no objection ' .. id .. ' in ' .. src) end
+    -- numbered notes show their id in bold already; others get it in the label
+    local tag = label .. '\\textsuperscript{\\dag}'
+    if not entry.explicit then tag = tag .. '\\enspace\\textbf{' .. id .. '}' end
+    out:insert(pandoc.RawBlock('latex', '\\begin{sidenote}' .. optstr .. '{' .. tag .. '}'))
+    out:insert(entry.para)
     out:insert(pandoc.RawBlock('latex', '\\end{sidenote}'))
   end
   out:insert(pandoc.RawBlock('latex', '\\switchcolumn'))

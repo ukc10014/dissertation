@@ -91,6 +91,21 @@
 }
 \newcommand{\critiquedstop}{\end{paracol}}
 
+% Prompts given to models (Appendix C; see filters/charter.lua)
+\newtcolorbox{promptbox}[1][]{%
+  enhanced, breakable,
+  colback=charterbg, colframe=charterframe,
+  boxrule=0.4pt, arc=1.5pt,
+  left=3mm, right=3mm, top=2mm, bottom=2mm,
+  before skip=0.6em, after skip=0.6em,
+  fontupper=\sffamily\scriptsize,
+  before upper={%
+    \setstretch{1.0}\RaggedRight
+    \setlength{\parindent}{0pt}\setlength{\parskip}{0.5em}%
+  },
+  #1
+}
+
 % #1: tcolorbox keys (colours); #2: model label printed above the note
 \newtcolorbox{sidenote}[2][]{%
   enhanced, sharp corners,

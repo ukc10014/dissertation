@@ -82,7 +82,7 @@
 \usepackage{paracol}
 \footnotelayout{p}
 \newcommand{\critiquedstart}{%
-  \columnratio{0.6}%
+  \columnratio{0.47}%
   \setlength{\columnsep}{6mm}%
   \setlength{\columnseprule}{0.2pt}%
   \colseprulecolor{charterframe!60}%
@@ -101,7 +101,7 @@
   fontupper=\sffamily\scriptsize,
   before upper={%
     \setstretch{1.05}\RaggedRight\setlength{\parindent}{0pt}%
-    {\tiny\color{black!55}#2\textsuperscript{\dag}}\par\vspace{0.3mm}%
+    {\tiny\color{black!55}#2}\par\vspace{0.3mm}%
   },
   #1
 }
