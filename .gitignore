@@ -26,3 +26,6 @@ tmp/
 # local export bundles
 artifacts/*.tar.gz
 *.tar.gz
+
+# figure source used by Appendix D
+!assets/images/practice/pr_v7_handout_cropped.pdf

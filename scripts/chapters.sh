@@ -9,4 +9,6 @@ FILES=(
   chapters/references.md
   chapters/zz_appendix_a_thin_values.md
   chapters/zz_appendix_b_charter.md
+  chapters/zz_appendix_c_images.md
+  chapters/zz_appendix_d_practice.md
 )
