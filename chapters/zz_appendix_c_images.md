@@ -1,6 +1,6 @@
 # Documentation: Bracewell-von Neumann Probe {#app:images}
 
-This appendix contains visualisations of the von Neumann Probe design (a variant is known as a Bracewell Probe). The idea of the Nightwatchman originates with Robert Nozick, but the current reference is a Forethought essay, which asks what values or guiding document such probes sent into space should have [@Delaney2026Nightwatchman;@Taylor2026SpaceGovernance].
+This appendix contains visualisations of the von Neumann Probe design (a variant is known as a Bracewell Probe).[^ch0-intergalactic-spreading] The idea of the Nightwatchman originates with Robert Nozick, but the current reference is a Forethought essay, which asks what values or guiding document such probes sent into space should have [@Delaney2026Nightwatchman;@Taylor2026SpaceGovernance].
 
 The models used were GPT-6.2-Astra on Max thinking-budget, and Fable-5.2-High/Opus-5.5-High. The prompts are (this is a portion of the GPT-6.2 version, and there is some variation between the models):
 
