@@ -16,7 +16,7 @@ Over the course of this project, my practice has shifted from early sculpture an
 
 ![Installation at Goldsmiths (2025): elements included a (dead) lobster, video/sound piece, poster, uranium glass, computers, other found materials, and software simulation.](assets/images/practice/IMG_7590.jpg){#fig:practice-7590 height=37%}
 
-![The lobster has two immediate references. Firstly, Lord Martin Rees' comment that it is unlikely that currently constituted biological humans would be well-suited for long-term space travel, the implication being that something more hardy with exoskeleton, low metabolism, high temperature tolerance, such as the xenomorphs in *Alien*, would be better fit. The second reference is the sentient, star-faring lobsters in Charlie Stross' *Accelerando*.](assets/images/practice/IMG_7592.jpg){#fig:practice-7592 height=37%}
+![The lobster has two immediate references. Firstly, Astronomer Royal Martin Rees' comment that it is unlikely that currently constituted biological humans would be well-suited for long-term space travel, the implication being that something more hardy with exoskeleton, low metabolism, high temperature tolerance, such as the xenomorphs in *Alien*, would be better fit. The second reference is the sentient, star-faring lobsters in Charlie Stross' *Accelerando*.](assets/images/practice/IMG_7592.jpg){#fig:practice-7592 height=37%}
 
 \begin{figure}[p]
 \centering
