@@ -5,7 +5,7 @@ variables:
   subparagraph: true
 metadata:
   author: "Kanad Chakrabarti"
-  date: "August 2026"
+  date: "December 2026"
   papersize: letter
   fontsize: 11pt
   documentclass: report
