@@ -1,6 +1,6 @@
 variables:
-  title: "What Would It Be Like to Be a Nightwatchman: Upon Value in Large Worlds with Other Minds"
-  title-meta: "What Would It Be Like to Be a Nightwatchman: Upon Value in Large Worlds with Other Minds"
+  title: "Being a Nightwatchman: Upon Value in Large Worlds with Other Minds"
+  title-meta: "Being a Nightwatchman: Upon Value in Large Worlds with Other Minds"
   # preamble.tex loads titlesec; this stops pandoc's template redefining \paragraph
   subparagraph: true
 metadata:
